@@ -1,5 +1,77 @@
 {
   "shows": {
+    "AMBH|123730|20261217|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "12:40 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|123730|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "12:40 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AMBH|123730|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "12:40 PM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AMBH|123731|20261217|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|123731|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AMBH|123731|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AMBH|123733|20261217|PLATINUM": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:05 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AMBH|123733|20261217|GOLD": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:05 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AMBH|123733|20261217|LOUNGERS": {
+      "venue": "AMB Cinemas: Gachibowli",
+      "time": "10:05 PM",
+      "date": "20261217",
+      "cat": "LOUNGERS",
+      "price": "295.00",
+      "status": "0"
+    },
     "PRHN|259087|20261217|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:00 AM",
@@ -22,7 +94,79 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "295.00",
+      "status": "0"
+    },
+    "PRHN|259349|20261217|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:10 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
       "status": "1"
+    },
+    "ACAS|40914|20261217|SEMI RECLINERS": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:00 PM",
+      "date": "20261217",
+      "cat": "SEMI RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACAS|40914|20261217|GOLD": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:00 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "ACEV|27286|20261217|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "01:10 PM",
+      "date": "20261217",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27286|20261217|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "01:10 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ACEV|27287|20261217|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:20 PM",
+      "date": "20261217",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27287|20261217|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:20 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ACEV|27289|20261217|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:40 PM",
+      "date": "20261217",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27289|20261217|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:40 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
     },
     "AACN|35134|20261217|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
@@ -48,20 +192,20 @@
       "price": "295.00",
       "status": "0"
     },
+    "AACN|35997|20261217|GOLD": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 AM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
     "AACN|35135|20261217|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:00 AM",
       "date": "20261217",
       "cat": "GOLD",
       "price": "350.00",
-      "status": "0"
-    },
-    "AACN|35135|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "11:00 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
       "status": "0"
     },
     "AACN|35135|20261217|LOUNGES": {
@@ -72,6 +216,22 @@
       "price": "295.00",
       "status": "0"
     },
+    "AACN|35135|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "11:00 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35998|20261217|GOLD": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "11:00 AM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
     "AACN|35136|20261217|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "02:00 PM",
@@ -80,19 +240,19 @@
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35136|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "02:00 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
     "AACN|35136|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "02:00 PM",
       "date": "20261217",
       "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35136|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "02:00 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "0"
     },
@@ -128,19 +288,19 @@
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35138|20261217|LOUNGES": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "0"
-    },
     "AACN|35138|20261217|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "08:00 PM",
       "date": "20261217",
       "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35138|20261217|LOUNGES": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 PM",
+      "date": "20261217",
+      "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
     },
@@ -152,6 +312,14 @@
       "price": "350.00",
       "status": "0"
     },
+    "AACN|35139|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "11:05 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
     "AACN|35139|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:05 PM",
@@ -160,13 +328,373 @@
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35139|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "11:05 PM",
+    "ABCS|11482|20261217|NORMAL": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "09:30 AM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11482|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "09:30 AM",
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11482|20261217|VIP": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "09:30 AM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
       "status": "0"
+    },
+    "ABCS|11483|20261217|NORMAL": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "12:35 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11483|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "12:35 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11483|20261217|VIP": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "12:35 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "ABCS|11484|20261217|NORMAL": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11484|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11484|20261217|VIP": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "03:50 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "ABCS|11485|20261217|NORMAL": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11485|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11485|20261217|VIP": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "07:10 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "ABCS|11486|20261217|NORMAL": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11486|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ABCS|11486|20261217|VIP": {
+      "venue": "Cinepolis: DSL Virtue Mall Uppal, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90124|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90124|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "1"
+    },
+    "IGMH|90119|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90119|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "08:50 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90125|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "11:15 AM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90125|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "11:15 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90120|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "1"
+    },
+    "IGMH|90120|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90126|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "02:40 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90126|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "02:40 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90121|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "03:40 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90121|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "03:40 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90127|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "06:05 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90127|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "06:05 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90122|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "07:05 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "1"
+    },
+    "IGMH|90122|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "07:05 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "1"
+    },
+    "IGMH|90128|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "09:30 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90128|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "09:30 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "IGMH|90123|20261217|ROYAL": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "ROYAL",
+      "price": "354.00",
+      "status": "0"
+    },
+    "IGMH|90123|20261217|EXECUTIVE": {
+      "venue": "INOX: GSM Mall, Hyderabad",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "CMMA|10056|20261217|NORMAL": {
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "09:40 AM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "2"
+    },
+    "CMMA|10056|20261217|VIP": {
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "09:40 AM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "CMMA|10058|20261217|NORMAL": {
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "04:30 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "2"
+    },
+    "CMMA|10058|20261217|VIP": {
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "04:30 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "CMMA|10060|20261217|NORMAL": {
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "11:20 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "2"
+    },
+    "CMMA|10060|20261217|VIP": {
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "11:20 PM",
+      "date": "20261217",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "0"
+    },
+    "ARMH|58167|20261217|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "10:15 AM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58168|20261217|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "01:15 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58169|20261217|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "04:15 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58170|20261217|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "07:20 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58171|20261217|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "10:30 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
     },
     "APNS|6330|20261217|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -206,7 +734,7 @@
       "date": "20261217",
       "cat": "CLASSIC",
       "price": "295.00",
-      "status": "1"
+      "status": "0"
     },
     "APNS|6331|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -302,7 +830,7 @@
       "date": "20261217",
       "cat": "CLASSIC",
       "price": "295.00",
-      "status": "1"
+      "status": "0"
     },
     "APNS|6335|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -312,308 +840,628 @@
       "price": "295.00",
       "status": "0"
     },
-    "PRHN|259348|20261218|EXECUTIVE": {
+    "CPCL|8862|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "09:45 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8862|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "09:45 AM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "2"
+    },
+    "CPCL|8852|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "10:15 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8852|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "10:15 AM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8864|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "12:45 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8864|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "12:45 PM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8863|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "01:35 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8863|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "01:35 PM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8865|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "04:05 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8865|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "04:05 PM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8866|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "07:25 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8866|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "07:25 PM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "2"
+    },
+    "CPCL|8867|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "10:45 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "CPCL|8867|20261217|PREMIUM": {
+      "venue": "Cinepolis: CCPL Mall Malkajgiri, Hyderabad",
+      "time": "10:45 PM",
+      "date": "20261217",
+      "cat": "PREMIUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|259351|20261220|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "1"
     },
-    "AACN|35140|20261218|GOLD": {
+    "PRHN|260074|20261220|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261220",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ACEV|27312|20261220|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "01:00 PM",
+      "date": "20261220",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27312|20261220|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "01:00 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ACEV|27313|20261220|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:10 PM",
+      "date": "20261220",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27313|20261220|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "04:10 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "ACEV|27315|20261220|RECLINERS": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:30 PM",
+      "date": "20261220",
+      "cat": "RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACEV|27315|20261220|GOLD": {
+      "venue": "ART CINEMAS: Vanasthalipuram",
+      "time": "10:30 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ACAS|40933|20261220|SEMI RECLINERS": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:15 PM",
+      "date": "20261220",
+      "cat": "SEMI RECLINERS",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ACAS|40933|20261220|GOLD": {
+      "venue": "AAA Cinemas: Ameerpet",
+      "time": "10:15 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "2"
+    },
+    "AACN|35152|20261220|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "08:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35140|20261218|LOUNGES": {
+    "AACN|35152|20261220|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "08:00 AM",
-      "date": "20261218",
-      "cat": "LOUNGES",
+      "date": "20261220",
+      "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35140|20261218|EXECUTIVE": {
+    "AACN|35152|20261220|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "08:00 AM",
-      "date": "20261218",
-      "cat": "EXECUTIVE",
+      "date": "20261220",
+      "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35141|20261218|GOLD": {
+    "AACN|36003|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 AM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AACN|35153|20261220|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35141|20261218|EXECUTIVE": {
+    "AACN|35153|20261220|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35141|20261218|LOUNGES": {
+    "AACN|35153|20261220|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35142|20261218|GOLD": {
+    "AACN|36004|20261220|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
-      "time": "02:00 PM",
-      "date": "20261218",
+      "time": "11:00 AM",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35142|20261218|EXECUTIVE": {
+    "AACN|35154|20261220|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "02:00 PM",
-      "date": "20261218",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
-    "AACN|35142|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "02:00 PM",
-      "date": "20261218",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "0"
-    },
-    "AACN|35143|20261218|GOLD": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "05:00 PM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35143|20261218|EXECUTIVE": {
+    "AACN|35154|20261220|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
-      "time": "05:00 PM",
-      "date": "20261218",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
-    "AACN|35143|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "05:00 PM",
-      "date": "20261218",
+      "time": "02:00 PM",
+      "date": "20261220",
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35144|20261218|GOLD": {
+    "AACN|35154|20261220|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
-      "time": "08:00 PM",
-      "date": "20261218",
+      "time": "02:00 PM",
+      "date": "20261220",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35155|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "05:00 PM",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35144|20261218|LOUNGES": {
+    "AACN|35155|20261220|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
-      "time": "08:00 PM",
-      "date": "20261218",
+      "time": "05:00 PM",
+      "date": "20261220",
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35144|20261218|EXECUTIVE": {
+    "AACN|35155|20261220|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
-      "time": "08:00 PM",
-      "date": "20261218",
+      "time": "05:00 PM",
+      "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "0"
     },
-    "AACN|35145|20261218|GOLD": {
+    "AACN|35156|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "AACN|35156|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35156|20261220|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35157|20261220|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:05 PM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35145|20261218|LOUNGES": {
+    "AACN|35157|20261220|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:05 PM",
-      "date": "20261218",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "0"
-    },
-    "AACN|35145|20261218|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "11:05 PM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
-    "APNS|6354|20261218|GOLD": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 AM",
-      "date": "20261218",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "0"
-    },
-    "APNS|6354|20261218|CLASSIC": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 AM",
-      "date": "20261218",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "2"
-    },
-    "APNS|6354|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 AM",
-      "date": "20261218",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "3"
-    },
-    "APNS|6355|20261218|GOLD": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "11:00 AM",
-      "date": "20261218",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "0"
-    },
-    "APNS|6355|20261218|CLASSIC": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "11:00 AM",
-      "date": "20261218",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "2"
-    },
-    "APNS|6355|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "11:00 AM",
-      "date": "20261218",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "3"
-    },
-    "APNS|6356|20261218|GOLD": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "02:00 PM",
-      "date": "20261218",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "0"
-    },
-    "APNS|6356|20261218|CLASSIC": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "02:00 PM",
-      "date": "20261218",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "2"
-    },
-    "APNS|6356|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "02:00 PM",
-      "date": "20261218",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "3"
-    },
-    "APNS|6357|20261218|GOLD": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "05:00 PM",
-      "date": "20261218",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "0"
-    },
-    "APNS|6357|20261218|CLASSIC": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "05:00 PM",
-      "date": "20261218",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "2"
-    },
-    "APNS|6357|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "05:00 PM",
-      "date": "20261218",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "3"
-    },
-    "APNS|6358|20261218|GOLD": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 PM",
-      "date": "20261218",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "0"
-    },
-    "APNS|6358|20261218|CLASSIC": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 PM",
-      "date": "20261218",
-      "cat": "CLASSIC",
       "price": "295.00",
       "status": "1"
     },
-    "APNS|6358|20261218|LOUNGES": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 PM",
-      "date": "20261218",
+    "AACN|35157|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "11:05 PM",
+      "date": "20261220",
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "2"
     },
-    "APNS|6359|20261218|GOLD": {
+    "ASHN|34771|20261220|SOFA": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "10:30 AM",
+      "date": "20261220",
+      "cat": "SOFA",
+      "price": "330.00",
+      "status": "0"
+    },
+    "ASHN|34771|20261220|PLATINUM": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "10:30 AM",
+      "date": "20261220",
+      "cat": "PLATINUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ASHN|34772|20261220|SOFA": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "01:35 PM",
+      "date": "20261220",
+      "cat": "SOFA",
+      "price": "330.00",
+      "status": "0"
+    },
+    "ASHN|34772|20261220|PLATINUM": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "01:35 PM",
+      "date": "20261220",
+      "cat": "PLATINUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ASHN|34773|20261220|SOFA": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "04:40 PM",
+      "date": "20261220",
+      "cat": "SOFA",
+      "price": "330.00",
+      "status": "0"
+    },
+    "ASHN|34773|20261220|PLATINUM": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "04:40 PM",
+      "date": "20261220",
+      "cat": "PLATINUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ASHN|34774|20261220|SOFA": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "07:45 PM",
+      "date": "20261220",
+      "cat": "SOFA",
+      "price": "330.00",
+      "status": "0"
+    },
+    "ASHN|34774|20261220|PLATINUM": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "07:45 PM",
+      "date": "20261220",
+      "cat": "PLATINUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ASHN|34775|20261220|SOFA": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "10:50 PM",
+      "date": "20261220",
+      "cat": "SOFA",
+      "price": "330.00",
+      "status": "0"
+    },
+    "ASHN|34775|20261220|PLATINUM": {
+      "venue": "Asian Cinemart: RC Puram",
+      "time": "10:50 PM",
+      "date": "20261220",
+      "cat": "PLATINUM",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58230|20261220|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "10:25 AM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58231|20261220|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "01:25 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58232|20261220|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "04:25 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58233|20261220|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "07:25 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ARMH|58234|20261220|GOLD": {
+      "venue": "Asian Radhika Multiplex: ECIL",
+      "time": "10:30 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "APNS|6348|20261220|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
-      "time": "11:05 PM",
-      "date": "20261218",
+      "time": "08:00 AM",
+      "date": "20261220",
       "cat": "GOLD",
       "price": "350.00",
       "status": "0"
     },
-    "APNS|6359|20261218|CLASSIC": {
+    "APNS|6348|20261220|CLASSIC": {
       "venue": "Aparna Cinemas: Shamshabad",
-      "time": "11:05 PM",
-      "date": "20261218",
+      "time": "08:00 AM",
+      "date": "20261220",
       "cat": "CLASSIC",
       "price": "295.00",
       "status": "2"
     },
-    "APNS|6359|20261218|LOUNGES": {
+    "APNS|6348|20261220|LOUNGES": {
       "venue": "Aparna Cinemas: Shamshabad",
-      "time": "11:05 PM",
-      "date": "20261218",
+      "time": "08:00 AM",
+      "date": "20261220",
       "cat": "LOUNGES",
       "price": "295.00",
+      "status": "3"
+    },
+    "APNS|6349|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "11:00 AM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "APNS|6349|20261220|CLASSIC": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "11:00 AM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
       "status": "2"
+    },
+    "APNS|6349|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "11:00 AM",
+      "date": "20261220",
+      "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "3"
+    },
+    "APNS|6350|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "02:00 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "APNS|6350|20261220|CLASSIC": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "02:00 PM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "2"
+    },
+    "APNS|6350|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "02:00 PM",
+      "date": "20261220",
+      "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "3"
+    },
+    "APNS|6351|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "05:00 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "APNS|6351|20261220|CLASSIC": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "05:00 PM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "2"
+    },
+    "APNS|6351|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "05:00 PM",
+      "date": "20261220",
+      "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "3"
+    },
+    "APNS|6352|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "APNS|6352|20261220|CLASSIC": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "2"
+    },
+    "APNS|6352|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "3"
+    },
+    "APNS|6353|20261220|GOLD": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "11:05 PM",
+      "date": "20261220",
+      "cat": "GOLD",
+      "price": "350.00",
+      "status": "0"
+    },
+    "APNS|6353|20261220|CLASSIC": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "11:05 PM",
+      "date": "20261220",
+      "cat": "CLASSIC",
+      "price": "295.00",
+      "status": "2"
+    },
+    "APNS|6353|20261220|LOUNGES": {
+      "venue": "Aparna Cinemas: Shamshabad",
+      "time": "11:05 PM",
+      "date": "20261220",
+      "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "3"
     }
   },
   "dates": {
     "20261217": "AVAILABLE",
-    "20261218": "BOOKABLE",
+    "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
-    "20261220": "AVAILABLE",
+    "20261220": "BOOKABLE",
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE"
